@@ -1,0 +1,4 @@
+Mac版本：使用终端执行即可全自动激活
+复制命令
+
+ curl -Ls ckey.run -o ckey.run && bash ckey.run
