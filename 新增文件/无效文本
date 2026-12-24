@@ -8,7 +8,7 @@ CSV-csv；Excel-xlsx；md、docx
 mysql
 DDL-create\drop\alter\truncate
 DML-insert、update、delete、call
-DQL-
+DQL-select
 DCL-
 
 
