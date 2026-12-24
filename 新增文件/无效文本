@@ -6,7 +6,7 @@ pandas-
 CSV-csv；Excel-xlsx；md、docx
 
 mysql
-DDL-
+DDL-create\drop\alter\truncate
 DML-
 DQL-
 DCL-
