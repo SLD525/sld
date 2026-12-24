@@ -1,23 +1,27 @@
 python
+
 requests-
 pandas-
-
+///
 
 CSV-csv；Excel-xlsx；md、docx
-
+///
 mysql
-DDL-create\drop\alter\truncate
+DDL-create、drop、alter、truncate
 DML-insert、update、delete、call
 DQL-select
 DCL-grant、revoke
-
+///
 垃圾文件*****
+水果、
+蔬菜、
+肉类-
 清理垃圾+++++
 
-
+///
 
 power bi
-
+///
 SPSS
 MATLAB
 时间序列、运筹学
