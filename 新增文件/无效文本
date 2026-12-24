@@ -9,7 +9,8 @@ mysql
 DDL-create\drop\alter\truncate
 DML-insert、update、delete、call
 DQL-select
-DCL-
+DCL-grant、revoke
+
 
 
 
