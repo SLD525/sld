@@ -1,12 +1,1 @@
-python
-
-requests-
-pandas-
-///
-mysql
-DDL-create、drop、alter、truncate
-DML-insert、update、delete、call
-DQL-select
-DCL-grant、revoke
-///
-power bi
+CSV-csv；Excel-xlsx；md、docx
